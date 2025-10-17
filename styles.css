@@ -1,0 +1,10 @@
+#libraryContainer{
+    display: grid;
+    padding-top: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.book{
+    background-color: #e2e8f0;
+    padding-left: 5px;
+}
